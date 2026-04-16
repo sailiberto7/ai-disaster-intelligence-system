@@ -1,0 +1,92 @@
+# Indian Food Dataset
+# Format: food_name,calories,protein,carbs,fat,category
+
+Biryani,450,18.5,52.0,18.0,Rice Dishes
+Dosa,168,4.2,30.0,3.5,South Indian
+Idli,58,2.0,11.0,0.5,South Indian
+Butter Chicken,438,28.0,9.0,32.0,Curry
+Paneer Tikka,270,14.0,6.0,20.0,Vegetarian
+Chole Bhature,427,12.0,58.0,16.0,North Indian
+Masala Dosa,230,5.0,38.0,6.0,South Indian
+Palak Paneer,265,12.0,8.0,20.0,Vegetarian
+Tandoori Chicken,275,35.0,3.0,12.0,Tandoor
+Aloo Gobi,155,4.0,22.0,6.0,Vegetarian
+Rajma Chawal,350,14.0,58.0,7.0,North Indian
+Samosa,262,5.0,28.0,15.0,Snacks
+Pav Bhaji,285,7.0,42.0,10.0,Street Food
+Kebabs,310,22.0,5.0,22.0,Tandoor
+Lassi,185,6.0,28.0,5.0,Beverages
+Roti,104,3.0,20.0,1.5,Bread
+Naan,262,7.0,45.0,6.0,Bread
+Paratha,250,6.0,35.0,10.0,Bread
+Puri,180,4.0,25.0,8.0,Bread
+Upma,180,5.0,28.0,6.0,South Indian
+Poha,150,4.0,26.0,4.0,Breakfast
+Medu Vada,150,5.0,18.0,6.0,South Indian
+Uttapam,190,6.0,32.0,5.0,South Indian
+Rasam,65,2.0,10.0,2.0,South Indian
+Sambar,120,6.0,18.0,3.0,South Indian
+Curd Rice,180,6.0,28.0,5.0,South Indian
+Lemon Rice,200,5.0,35.0,5.0,South Indian
+Coconut Rice,220,5.0,32.0,8.0,South Indian
+Egg Curry,280,18.0,8.0,20.0,Egg Dishes
+Fish Curry,320,28.0,6.0,20.0,Seafood
+Prawn Masala,290,26.0,8.0,18.0,Seafood
+Mutton Curry,420,32.0,6.0,30.0,Meat
+Chicken Tikka Masala,380,28.0,10.0,26.0,Curry
+Dal Makhani,280,12.0,28.0,14.0,Dal
+Dal Tadka,180,10.0,24.0,6.0,Dal
+Dal Fry,170,9.0,22.0,5.0,Dal
+Kadhi Pakora,250,8.0,20.0,15.0,Curry
+Malai Kofta,350,10.0,25.0,24.0,Vegetarian
+Shahi Paneer,320,14.0,12.0,26.0,Vegetarian
+Kadai Paneer,280,15.0,10.0,20.0,Vegetarian
+Matar Paneer,260,14.0,14.0,16.0,Vegetarian
+Baingan Bharta,180,4.0,16.0,12.0,Vegetarian
+Bhindi Masala,160,4.0,14.0,10.0,Vegetarian
+Aloo Matar,170,6.0,24.0,6.0,Vegetarian
+Vegetable Korma,240,6.0,20.0,15.0,Vegetarian
+Mixed Veg,150,5.0,18.0,7.0,Vegetarian
+Jeera Rice,220,4.0,42.0,4.0,Rice Dishes
+Veg Biryani,380,10.0,58.0,12.0,Rice Dishes
+Chicken Biryani,480,24.0,52.0,20.0,Rice Dishes
+Mutton Biryani,520,28.0,50.0,24.0,Rice Dishes
+Egg Biryani,420,18.0,48.0,18.0,Rice Dishes
+Fried Rice,320,8.0,48.0,12.0,Rice Dishes
+Hakka Noodles,280,8.0,42.0,10.0,Chinese
+Manchurian,350,10.0,38.0,18.0,Chinese
+Spring Rolls,220,6.0,28.0,10.0,Chinese
+Soup,80,3.0,12.0,2.0,Starters
+Pakora,180,5.0,20.0,10.0,Snacks
+Bhajji,160,4.0,18.0,8.0,Snacks
+Kachori,280,6.0,32.0,15.0,Snacks
+Chaat,200,6.0,28.0,8.0,Street Food
+Pani Puri,120,3.0,20.0,3.0,Street Food
+Bhel Puri,180,5.0,26.0,6.0,Street Food
+Sev Puri,200,5.0,24.0,10.0,Street Food
+Dahi Puri,220,6.0,28.0,9.0,Street Food
+Ragda Pattice,250,8.0,35.0,10.0,Street Food
+Vada Pav,280,6.0,38.0,12.0,Street Food
+Misal Pav,320,12.0,42.0,14.0,Street Food
+Thali,650,25.0,85.0,25.0,Complete Meal
+Gulab Jamun,350,5.0,50.0,15.0,Sweets
+Jalebi,280,3.0,48.0,8.0,Sweets
+Rasgulla,180,5.0,35.0,3.0,Sweets
+Kheer,220,6.0,38.0,6.0,Sweets
+Halwa,300,5.0,45.0,12.0,Sweets
+Barfi,320,8.0,42.0,14.0,Sweets
+Ladoo,280,6.0,38.0,12.0,Sweets
+Kulfi,200,6.0,28.0,8.0,Desserts
+Ice Cream,250,5.0,30.0,12.0,Desserts
+Rabri,350,10.0,45.0,15.0,Desserts
+Basundi,280,8.0,38.0,12.0,Desserts
+Chai,50,2.0,8.0,1.5,Beverages
+Coffee,60,2.0,10.0,2.0,Beverages
+Badam Milk,180,8.0,20.0,8.0,Beverages
+Thandai,220,6.0,28.0,10.0,Beverages
+Nimbu Pani,40,1.0,10.0,0.5,Beverages
+Jal Jeera,35,1.0,8.0,0.5,Beverages
+Coconut Water,45,2.0,10.0,0.5,Beverages
+Sweet Lassi,250,8.0,35.0,8.0,Beverages
+Salt Lassi,120,6.0,15.0,4.0,Beverages
+Chaas,50,3.0,8.0,1.5,Beverages
